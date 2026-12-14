@@ -1,0 +1,63 @@
+{
+  "case_count": 5,
+  "cases": [
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "High-fashion magazine cover editorial focused on a sculptural avant-garde gown",
+      "filename": "chrome-glass-avant-garde-gown.md",
+      "media_type": "Image",
+      "normalized_model_key": "nano-banana-3",
+      "product_category": "Dress",
+      "raw_model": "Nano Banana 3",
+      "source_path": "cases/chrome-glass-avant-garde-gown.md",
+      "title": "Chrome Glass Avant-Garde Gown"
+    },
+    {
+      "content_category": "Campaign Poster",
+      "fashion_use_case": "1970s avant-garde fashion advertisement centered on a minimalist cobalt dress",
+      "filename": "cobalt-dress-fashion-advertisement.md",
+      "media_type": "Image",
+      "normalized_model_key": "nano-banana-3",
+      "product_category": "Dress",
+      "raw_model": "Nano Banana 3",
+      "source_path": "cases/cobalt-dress-fashion-advertisement.md",
+      "title": "Cobalt Dress Fashion Advertisement"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Luxury fashion editorial showcasing architectural crimson silk gown fabric physics",
+      "filename": "crimson-silk-gown-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "nano-banana-3",
+      "product_category": "Dress",
+      "raw_model": "Nano Banana 3",
+      "source_path": "cases/crimson-silk-gown-fashion-editorial.md",
+      "title": "Crimson Silk Gown Fashion Editorial"
+    },
+    {
+      "content_category": "Campaign Poster",
+      "fashion_use_case": "Street-style fashion campaign image featuring a dark overcoat silhouette with STYLE lettering",
+      "filename": "overcoat-street-style-campaign.md",
+      "media_type": "Image",
+      "normalized_model_key": "nano-banana-3",
+      "product_category": "Outerwear",
+      "raw_model": "Nano Banana 3",
+      "source_path": "cases/overcoat-street-style-campaign.md",
+      "title": "Overcoat Street Style Campaign"
+    },
+    {
+      "content_category": "Lookbook",
+      "fashion_use_case": "Fashion magazine collage mood board with labeled garment and accessory cutouts",
+      "filename": "pinterest-outfit-mood-board.md",
+      "media_type": "Image",
+      "normalized_model_key": "nano-banana-3",
+      "product_category": "Full Outfit",
+      "raw_model": "Nano Banana 3",
+      "source_path": "cases/pinterest-outfit-mood-board.md",
+      "title": "Pinterest Outfit Mood Board"
+    }
+  ],
+  "generated_from": "KoozeeAI/ai-fashion-prompts",
+  "normalized_model_key": "nano-banana-3",
+  "repository": "KoozeeAI/awesome-nano-banana-3-fashion-prompts"
+}
