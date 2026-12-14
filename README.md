@@ -4,7 +4,7 @@ Explore curated Nano Banana 3 fashion prompts for apparel campaigns, fashion pro
 
 Browse visual examples here, then open each Case page for the complete, unchanged Original Prompt.
 
-
+**[Nano Banana 3 Fashion Prompt Library](https://koozee.ai/prompts/nano-banana-3)**
 
 ## 📚 Table of Contents
 
@@ -233,6 +233,9 @@ Explore Nano Banana 3 fashion prompts for product photography, campaign creative
 ## 🚀 Create with KOOZEE
 
 Discover a fashion prompt → review the result → open the complete prompt → create with KOOZEE.
+
+- [Explore KOOZEE](https://koozee.ai/)
+- [Start Creating](https://koozee.ai/app)
 
 ## 🔗 More Prompt Libraries
 
